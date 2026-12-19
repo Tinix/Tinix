@@ -12,7 +12,7 @@ Outside of code, I like spending time with friends and drinking mate 🧉
 
   [![Elixir](https://img.shields.io/badge/Elixir-4B275F?style=for-the-badge&logo=elixir&logoColor=white&labelColor=101010)]()
   [![Phoenix Framework](https://img.shields.io/badge/Phoenix_Framework-E95420?style=for-the-badge&logo=elixir&logoColor=white&labelColor=101010)]()
-  [![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white&labelColor=101010)]()
+  [![Zig](https://img.shields.io/badge/Zig-F7A41D?style=for-the-badge&logo=zig&logoColor=white&labelColor=101010)]()
   [![Rust](https://img.shields.io/badge/Rust-b7410e?style=for-the-badge&logo=rust&logoColor=white&labelColor=101010)]()
   [![Gleam](https://img.shields.io/badge/Gleam-ffaff3?style=for-the-badge&logo=gleam&logoColor=white&labelColor=101010)]()
   [![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white&labelColor=101010)]()
