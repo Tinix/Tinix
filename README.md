@@ -8,8 +8,6 @@ I've been using GNU/Linux since 1998: Debian is home, with a soft spot for FreeB
 Outside of code, I like spending time with friends and drinking mate 🧉
 </p>
 
-**🚀 CEO & Founder at [TINIXTECH](https://tinixtech.com)** — Elixir software consultancy: development, server administration, cybersecurity and IoT.
-
 **🌱 Technology Stack**
 
   [![Elixir](https://img.shields.io/badge/Elixir-4B275F?style=for-the-badge&logo=elixir&logoColor=white&labelColor=101010)]()
@@ -35,3 +33,7 @@ Outside of code, I like spending time with friends and drinking mate 🧉
 [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/tinix)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tinix)
 [![Twitch](https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white)](https://www.twitch.tv/tinixdev)
+
+✨ You can follow me on Twitter [@tinix](https://twitter.com/tinix)
+
+If you like my work and want me to be able to keep improving it, please sponsor me on GitHub.
