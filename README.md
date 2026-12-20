@@ -36,4 +36,4 @@ Outside of code, I like spending time with friends and drinking mate 🧉
 
 ✨ You can follow me on Twitter [@tinix](https://twitter.com/tinix)
 
-If you like my work and want me to be able to keep improving it, please sponsor me on GitHub.
+If you like my work and want me to be able to keep improving it, please [sponsor me on GitHub](https://github.com/sponsors/Tinix).
