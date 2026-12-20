@@ -36,4 +36,18 @@ Outside of code, I like spending time with friends and drinking mate 🧉
 
 ✨ You can follow me on Twitter [@tinix](https://twitter.com/tinix)
 
+## 🚀 Projects
+
+- [**Zyphor**](https://github.com/Tinix/zyphor): an experimental programming language written in Zig.
+- [**Raster**](https://github.com/Tinix/raster): a blazing-fast, Lua-extensible text editor built in Rust.
+- [**Ancla**](https://github.com/Tinix/ancla): pin files per project and jump to them instantly. Harpoon-style navigation for Emacs.
+- [**ex_mon**](https://github.com/Tinix/ex_mon): a turn-based battle game in Elixir, played from IEx against a computer opponent.
+
+## 🌐 Around the web
+
+- Blog: [danieltinivella.dev](https://danieltinivella.dev)
+- Organization: [TinixDev](https://github.com/tinixdev)
+
+## 💖 Sponsor
+
 If you like my work and want me to be able to keep improving it, please [sponsor me on GitHub](https://github.com/sponsors/Tinix).
