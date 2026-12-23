@@ -1,12 +1,12 @@
 ## Hello 👋, my name is Daniel Tinivella
 
-<p align="center">
+
 Also known as Tinix.
 Software engineer based in Córdoba, Argentina.
 These days I mostly work with Elixir and Phoenix, and I also enjoy Zig, Rust and Gleam.
 I've been using GNU/Linux since 1998: Debian is home, with a soft spot for FreeBSD.
 Outside of code, I like spending time with friends and drinking mate 🧉
-</p>
+
 
 **🌱 Technology Stack**
 
@@ -34,7 +34,6 @@ Outside of code, I like spending time with friends and drinking mate 🧉
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tinix)
 [![Twitch](https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white)](https://www.twitch.tv/tinixdev)
 
-✨ You can follow me on Twitter [@tinix](https://twitter.com/tinix)
 
 **🚀 Projects**
 
