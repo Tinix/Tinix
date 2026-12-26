@@ -1,4 +1,4 @@
-## Hello 👋, my name is Daniel Tinivella
+## Hi folks 👋, I'm Daniel Tinivella.
 
 
 Also known as Tinix.
